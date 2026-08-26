@@ -4,9 +4,7 @@ Static bilingual privacy and support site for the iOS app Today Ends Here.
 
 Public routes:
 
-- `/zh/privacy/`
-- `/zh/support/`
-- `/en/privacy/`
-- `/en/support/`
+- `/privacy.html` — bilingual privacy policy
+- `/support.html` — bilingual user support
 
 Contact: graham.zhangjiatong@gmail.com
